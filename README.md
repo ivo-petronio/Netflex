@@ -9,7 +9,7 @@
 
 ## About
 This is a clone of the Netflix homepage that was built with the goal of practicing advanced JavaScript and CSS3 features in a fun way.
-[If you'd like, please click here](ivo-petronio.github.io/Netflex/)
+If you'd like, please [click here](https://ivo-petronio.github.io/Netflex/) to visit this project.
 <br />
 <br />
 
